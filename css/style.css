@@ -2603,3 +2603,18 @@ html { scroll-behavior: smooth; }
   .checklist-item input[type="checkbox"]{ appearance:auto; }
 }
 
+
+/* ── Badge avis Google (pur code, injecté par social-proof.js) ── */
+.img-google{ text-align:center; }
+.google-badge{ display:inline-flex; align-items:center; gap:10px; vertical-align:middle; }
+.google-badge .gb-g{ flex:0 0 auto; }
+.gb-mid{ display:inline-flex; flex-direction:column; gap:2px; }
+.gb-stars{ display:inline-flex; gap:2px; line-height:0; }
+.gb-rating{ font-size:16px; color:#232323; white-space:nowrap; }
+.gb-rating strong{ font-weight:700; }
+.gb-faces{ display:inline-flex; align-items:center; }
+.img-google .gb-faces img{ width:33.5px; height:33.5px; max-width:33.5px; border-radius:50%; border:2px solid #fff; object-fit:cover; }
+.gb-faces img:not(:first-child){ margin-left:-11px; }
+.gb-count{ width:33.5px; height:33.5px; box-sizing:border-box; border-radius:50%; background:#024416; border:2px solid #fff; margin-left:-11px; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; color:#fff; }
+
+@media (max-width:480px){ .google-badge{ transform:scale(0.8); transform-origin:center; } }
