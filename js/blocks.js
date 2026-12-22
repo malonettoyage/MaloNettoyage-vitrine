@@ -24,6 +24,7 @@
   <div class="partners-viewport">
     <div class="partners-track">
       <div class="partner-card"><img src="/img/logo-partenaire/logo-dgip.webp" alt="logo partenaire etat de vaud dgip" loading="lazy"></div>
+      <div class="partner-card"><img src="/img/logo-partenaire/logo-migrolino.webp" alt="logo partenaire migrolino" loading="lazy"></div>
       <div class="partner-card"><img src="/img/logo-partenaire/logo-speedwings.webp" alt="logo partenaire speedwings" loading="lazy"></div>
       <div class="partner-card"><img src="/img/logo-partenaire/logo-dom.webp" alt="logo partenaire DOM architectes associés" loading="lazy"></div>
       <div class="partner-card"><img src="/img/logo-partenaire/logo-metalconcept.webp" alt="logo partenaire metal concept SA" loading="lazy"></div>
